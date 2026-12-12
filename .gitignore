@@ -1,0 +1,17 @@
+node_modules/
+app/
+release/
+.DS_Store
+tests/output/
+*.log
+
+Installers/
+TruckMatch.app/
+
+# Keep business spreadsheets, reports and local settings out of Git
+*.[xX][lL][sS]*
+*.[cC][sS][vV]
+*.[tT][sS][vV]
+*.[oO][dD][sS]
+.env
+.env.*

@@ -1,0 +1,30 @@
+appId: com.truckmatch.desktop
+productName: TruckMatch
+electronLanguages: [en]
+copyright: TruckMatch
+directories:
+  output: release
+files:
+  - app/**/*
+  - package.json
+  - '!node_modules/**/*'
+npmRebuild: false
+asar: true
+icon: app/icon.png
+artifactName: '${productName}-${os}-${arch}.${ext}'
+mac:
+  category: public.app-category.business
+  identity: '-'
+  hardenedRuntime: false
+  target: dmg
+win:
+  target: nsis
+  signExecutable: false
+nsis:
+  oneClick: true
+  perMachine: false
+  createDesktopShortcut: true
+linux:
+  category: Office
+  syncDesktopName: true
+  target: AppImage
